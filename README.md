@@ -2,13 +2,15 @@
 
 All the flights of your sector in one list.
 
-**English** · [Português](README.pt.md) · [Download](download) · [Manual in PDF](manual/Sector-List-Manual-EN.pdf)
+**English** · [Português](README.pt.md) · [Download](https://github.com/pmlgdfp/Sector-List/releases/latest) · [Manual in PDF](manual/Sector-List-Manual-EN.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Sector-List/total?label=downloads)
 
 ![Sector List](images/sector-list.png)
 
 ## Install and use, in short
 
-1. Download [`Sector-List-Quick.exe`](download/Sector-List-Quick.exe?raw=true), close EuroScope and double-click it. It installs everything by itself.
+1. Download [`Sector-List-Quick.exe`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List-Quick.exe), close EuroScope and double-click it. It installs everything by itself.
 2. Open EuroScope: it is already on.
 3. The window appears on the radar. Type `.LFRSECT` and press <kbd>Enter</kbd> to close it or open it again.
 
@@ -33,14 +35,14 @@ The **Sector List** shows the flights in your sector and those that are arriving
 
 ### What there is to download
 
-Everything is on the project page, in the folder [`download`](download). Choose **one** of these files:
+Everything is on the project page, in [Releases](https://github.com/pmlgdfp/Sector-List/releases/latest). Choose **one** of these files:
 
 | File | What it is for |
 |---|---|
-| [`Sector-List-Quick.exe`](download/Sector-List-Quick.exe?raw=true) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
-| [`Sector-List-Setup.exe`](download/Sector-List-Setup.exe?raw=true) | Normal. Installer where you choose the folder. |
-| [`Sector-List.zip`](download/Sector-List.zip?raw=true) | The plug-in, this manual and the licences, to copy by hand. |
-| [`Sector-List.dll`](download/Sector-List.dll?raw=true) | Only the plug-in. |
+| [`Sector-List-Quick.exe`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List-Quick.exe) | Quick. Double-click it and it is done: it finds EuroScope, installs the tool and switches it on. Double-click it again to take it out. |
+| [`Sector-List-Setup.exe`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List-Setup.exe) | Normal. Installer where you choose the folder. |
+| [`Sector-List.zip`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List.zip) | The plug-in, this manual and the licences, to copy by hand. |
+| [`Sector-List.dll`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List.dll) | Only the plug-in. |
 
 ### The quick way
 

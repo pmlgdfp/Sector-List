@@ -2,13 +2,15 @@
 
 Todos os voos do teu setor numa lista.
 
-[English](README.md) · **Português** · [Descarregar](download) · [Manual em PDF](manual/Sector-List-Manual-PT.pdf)
+[English](README.md) · **Português** · [Descarregar](https://github.com/pmlgdfp/Sector-List/releases/latest) · [Manual em PDF](manual/Sector-List-Manual-PT.pdf)
+
+![Downloads](https://img.shields.io/github/downloads/pmlgdfp/Sector-List/total?label=downloads)
 
 ![Sector List](images/sector-list.png)
 
 ## Instalar e usar, em resumo
 
-1. Descarrega [`Sector-List-Quick.exe`](download/Sector-List-Quick.exe?raw=true), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
+1. Descarrega [`Sector-List-Quick.exe`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List-Quick.exe), fecha o EuroScope e dá-lhe dois cliques. Ele instala tudo sozinho.
 2. Abre o EuroScope: já está ligado.
 3. A janela aparece no radar. Escreve `.LFRSECT` e carrega em <kbd>Enter</kbd> para a fechar ou voltar a abrir.
 
@@ -33,14 +35,14 @@ A **Sector List** mostra os voos que estão no teu setor e os que estão a chega
 
 ### O que há para descarregar
 
-Está tudo na página do projeto, na pasta [`download`](download). Escolhe **um** destes ficheiros:
+Está tudo na página do projeto, nos [Releases](https://github.com/pmlgdfp/Sector-List/releases/latest). Escolhe **um** destes ficheiros:
 
 | Ficheiro | Para que serve |
 |---|---|
-| [`Sector-List-Quick.exe`](download/Sector-List-Quick.exe?raw=true) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
-| [`Sector-List-Setup.exe`](download/Sector-List-Setup.exe?raw=true) | Normal. Instalador em que escolhes a pasta. |
-| [`Sector-List.zip`](download/Sector-List.zip?raw=true) | O plugin, este manual e as licenças, para copiar à mão. |
-| [`Sector-List.dll`](download/Sector-List.dll?raw=true) | Só o plugin. |
+| [`Sector-List-Quick.exe`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List-Quick.exe) | Rápido. Dois cliques e fica pronto: encontra o EuroScope, instala e liga. Com mais dois cliques, tira. |
+| [`Sector-List-Setup.exe`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List-Setup.exe) | Normal. Instalador em que escolhes a pasta. |
+| [`Sector-List.zip`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List.zip) | O plugin, este manual e as licenças, para copiar à mão. |
+| [`Sector-List.dll`](https://github.com/pmlgdfp/Sector-List/releases/latest/download/Sector-List.dll) | Só o plugin. |
 
 ### Rápido
 
