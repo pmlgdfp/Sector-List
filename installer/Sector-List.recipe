@@ -1,0 +1,2 @@
+block SECTOR-LIST
+swap Plugins*.txt TopSky plugin:ACList/Sector List/m_Visible:1 => TopSky plugin:ACList/Sector List/m_Visible:0
