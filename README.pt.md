@@ -109,7 +109,7 @@ Só no modo normal e à mão. O rápido já faz isto.
 | **COPN** | Ponto de coordenação de entrada. |
 | **ATYP** | Tipo de avião. |
 | **CFL** | Nível autorizado. |
-| **SID / ADES** | Saída e destino. |
+| **SID / ADES** | Saída (ou **RWY HDG**) e destino. |
 | **N1** | Setor seguinte. |
 | **ETA** | Hora prevista de chegada. |
 | **STAR / ARWY** | Chegada e pista. |

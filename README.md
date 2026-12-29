@@ -109,7 +109,7 @@ Only for the normal way and by hand. The quick way already does this.
 | **COPN** | Entry coordination point. |
 | **ATYP** | Aircraft type. |
 | **CFL** | Cleared level. |
-| **SID / ADES** | Departure and destination. |
+| **SID / ADES** | Departure (or **RWY HDG**) and destination. |
 | **N1** | Next sector. |
 | **ETA** | Estimated time of arrival. |
 | **STAR / ARWY** | Arrival and runway. |
